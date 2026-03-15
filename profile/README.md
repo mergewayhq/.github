@@ -15,3 +15,4 @@ Our projects explore:
 Mergeway is opinionated, pragmatic, and developer-first.
 If your team maintains data in Git and cares about correctness, clarity, and traceability, you’re in the right place.
 
+For more information, visit [https://mergewayhq.github.io](https://mergewayhq.github.io)
